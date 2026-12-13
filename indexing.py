@@ -13,3 +13,7 @@ print(arr[1:5])
 print(arr[:5])
 print(arr[::2])
 print(arr[::-1])
+
+# fancy indexing
+
+print(arr[[0,2,4]])
