@@ -32,4 +32,19 @@ int_arr = float_array.astype(int)
 print(int_arr)
 print(int_arr1)
 
+new_arr = np.array([1,2,3,4])
 
+print(new_arr * 2)
+print(new_arr + 2)
+print(new_arr ** 2)
+
+# Aggregations
+
+# min max sum 
+
+print(np.sum(new_arr))
+print(np.mean(new_arr))
+print(np.min(new_arr))
+print(np.max(new_arr))
+print(np.std(new_arr))
+print(np.var(new_arr))
