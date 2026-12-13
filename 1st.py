@@ -33,4 +33,3 @@ print(sequence_array)
 
 identity_mat = np.eye(3)
 print(identity_mat)
-
