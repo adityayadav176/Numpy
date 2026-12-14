@@ -1,0 +1,52 @@
+[
+    {
+        "student_id": 101,
+        "name": "Aarav",
+        "age": 20,
+        "course": "BCA",
+        "city": "Agra",
+        "maths": 85,
+        "python": 90,
+        "attendance_percent": 92
+    },
+    {
+        "student_id": 102,
+        "name": "Priya",
+        "age": 19,
+        "course": "BCA",
+        "city": "Delhi",
+        "maths": 92,
+        "python": 87,
+        "attendance_percent": 95
+    },
+    {
+        "student_id": 103,
+        "name": "Rahul",
+        "age": 21,
+        "course": "BSc",
+        "city": "Jaipur",
+        "maths": 78,
+        "python": 82,
+        "attendance_percent": 80
+    },
+    {
+        "student_id": 104,
+        "name": "Sneha",
+        "age": 20,
+        "course": "BCA",
+        "city": "Agra",
+        "maths": 88,
+        "python": 94,
+        "attendance_percent": 97
+    },
+    {
+        "student_id": 105,
+        "name": "Kabir",
+        "age": 22,
+        "course": "BCom",
+        "city": "Lucknow",
+        "maths": 74,
+        "python": 76,
+        "attendance_percent": 75
+    }
+]
